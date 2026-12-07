@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "elpycode"
+version = "2.0.0"
+description = "An Effective Lagrangian for Nuclear Stellar Astrophysics in a Python package with GPU acceleration by PyTorch"
+authors = [{ name = "Elvis do Amaral Soares" }]
+license = { file = "LICENSE" }
+readme = "README.md"
+classifiers = [
+    "License :: OSI Approved :: BSD License",
+    "Programming Language :: Python :: 3",
+    "Topic :: Scientific/Engineering :: Astronomy",
+    "Topic :: Scientific/Engineering :: Physics",
+]
+requires-python = ">=3.9"
+dependencies = ["torch>=2.0", "numpy>=1.22", "torchdiffeq>=0.2.3"]
+
+[project.optional-dependencies]
+test = ["pytest"]
+docs = ["mkdocs-material", "mkdocstrings[python]", "matplotlib"]
+examples = ["matplotlib", "jupyter", "nbconvert"]
+
+[tool.setuptools]
+packages = ["elpycode", "elpycode.eos"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

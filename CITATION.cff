@@ -1,0 +1,34 @@
+cff-version: 1.2.0
+message: "If you use Elpycode, please cite the software and the PhD thesis in which the method was developed."
+title: "Elpycode: An Effective Lagrangian for Nuclear Stellar Astrophysics in a Python package with GPU acceleration by PyTorch"
+type: software
+authors:
+  - family-names: Soares
+    given-names: Elvis do Amaral
+    affiliation: "Programa de Engenharia Química (PEQ/COPPE), Universidade Federal do Rio de Janeiro"
+    orcid: "https://orcid.org/0000-0002-6202-9875"
+version: 2.0.0
+date-released: 2026-12-07
+license: BSD-3-Clause
+repository-code: "https://github.com/elvissoares/Elpycode"
+keywords:
+  - white dwarfs
+  - type Ia supernovae
+  - effective Lagrangian
+  - Lagrangian hydrodynamics
+  - nuclear astrophysics
+  - PyTorch
+preferred-citation:
+  type: thesis
+  thesis-type: "PhD thesis"
+  title: "Non-equilibrium Phenomena in Thermonuclear Supernovae: from life to death of white dwarf stars"
+  authors:
+    - family-names: Soares
+      given-names: Elvis do Amaral
+      orcid: "https://orcid.org/0000-0002-6202-9875"
+  institution:
+    name: "Instituto de Física, Universidade Federal do Rio de Janeiro"
+    city: "Rio de Janeiro"
+    country: BR
+  year: 2017
+  url: "https://elvissoares.github.io/files/Soares2017-PhDThesis.pdf"

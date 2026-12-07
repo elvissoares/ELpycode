@@ -1,0 +1,82 @@
+site_name: Elpycode
+site_description: An Effective Lagrangian for Nuclear Stellar Astrophysics in a Python package with GPU acceleration by PyTorch
+site_author: Elvis do Amaral Soares
+repo_url: https://github.com/elvissoares/Elpycode
+repo_name: elvissoares/Elpycode
+edit_uri: ""
+copyright: Elvis do Amaral Soares - based on the PhD thesis "Non-equilibrium Phenomena in Thermonuclear Supernovae" (UFRJ, 2017)
+
+theme:
+  name: material
+  features:
+    - navigation.sections
+    - navigation.top
+    - navigation.footer
+    - content.code.copy
+    - toc.follow
+  palette:
+    scheme: default
+    primary: indigo
+    accent: blue
+
+nav:
+  - Home: index.md
+  - Getting started: getting-started.md
+  - Physics:
+      - Equation of state: physics/equation-of-state.md
+      - Opacities and conduction: physics/opacities.md
+      - Thermonuclear reactions: physics/nuclear-reactions.md
+  - Numerics:
+      - Effective Lagrangian hydrodynamics: numerics/lagrangian-hydrodynamics.md
+      - Integration and time-stepping: numerics/time-integration.md
+  - Delayed thermalization: delayed-thermalization.md
+  - "Appendix A: semi-degenerate EoS": appendix-a-eos.md
+  - Examples (thesis figures): examples.md
+  - Validation: validation.md
+  - Implementation notes: implementation-notes.md
+  - API reference: api.md
+  - References: references.md
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - def_list
+  - footnotes
+  - tables
+  - toc:
+      permalink: true
+  - pymdownx.arithmatex:
+      generic: true
+  - pymdownx.details
+  - pymdownx.highlight
+  - pymdownx.superfences
+  - pymdownx.snippets:
+      base_path: ["docs"]
+
+extra_css:
+  - stylesheets/extra.css
+
+extra_javascript:
+  - javascripts/mathjax.js
+  - https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js
+
+plugins:
+  - search
+  - mkdocstrings:
+      handlers:
+        python:
+          paths: ["."]
+          options:
+            show_source: false
+            docstring_style: sphinx
+            members_order: source
+            show_root_heading: true
+            heading_level: 3
+            filters: ["!^_"]
+
+exclude_docs: |
+  figures/*.md
+  scripts/
+
+validation:
+  anchors: warn

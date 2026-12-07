@@ -1,0 +1,5 @@
+/* wider content column for long equations */
+.md-grid { max-width: 1480px; }
+.md-typeset div.arithmatex { overflow-x: auto; overflow-y: hidden; }
+.md-typeset div.arithmatex mjx-container[display="true"] { font-size: 92% !important; }
+.md-typeset img { display: block; margin: 0 auto; }
